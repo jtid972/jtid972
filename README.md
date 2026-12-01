@@ -12,6 +12,9 @@ French public sector IT engineer and CIO. I build open-source tools that simplif
 "Vidéo pas à pas"	
 Transforme une vidéo ou un audio en dossier de préparation pour une IA (transcription + captures) : pour un usage par exemple de rédaction assistée par IA de tutoriels, de guides, et de  notes de synthèse
 
+"Guide vocal pas à pas"	
+Transforme un texte en guide vocal téléphonique prêt à importer (Alcatel OXE en WAV G.711, Asterisk / FreePBX en MP3 ou WAV), avec 4 voix françaises synthétisées localement et hors ligne (Piper) — [jtid972/guide-vocal-pas-a-pas](https://github.com/jtid972/guide-vocal-pas-a-pas) · AGPL-3.0
+
 "Compression pas à pas"	
 Allège vidéos, images, documents bureautiques et PDF sans changer leur format, avec estimation du gain ; PDF scanné → Word / PowerPoint modifiable	bientôt disponible
 
