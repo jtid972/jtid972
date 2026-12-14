@@ -18,15 +18,6 @@ Transforme un texte en guide vocal téléphonique prêt à importer (Alcatel OXE
 "Compression pas à pas"	
 Allège vidéos, images, documents bureautiques et PDF sans changer leur format, avec estimation du gain ; PDF scanné → Word / PowerPoint modifiable	bientôt disponible
 
-"Windows Server Hyper-V pas à pas"	Utilitaires d'administration et d'automatisation	bientôt disponible
-
-"Scaleway IA générative & Serverless pas à pas"	Outils de déploiement et d'exploitation	bientôt disponible
-
-"Microsoft 365	Utilitaires d'administration pas à pas"	bientôt disponible
-
-"Google Workspace	Utilitaires d'administration pas à pas"	bientôt disponible
-
-"OnlyOffice	Intégrations et outils pas à pas" 	bientôt disponible
 
 
 ⚙️ Ma façon de construire
